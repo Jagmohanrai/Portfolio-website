@@ -15,7 +15,7 @@ The GitHub Actions workflow in `.github/workflows/deploy.yml` builds and publish
 2. In the repository, open **Settings → Pages** and set the publishing source to **GitHub Actions**.
 3. Push to `main` or `master`, or run the workflow from the **Actions** tab.
 
-The build config adds the repository path automatically for project sites and leaves it off for `owner.github.io` sites.
+The workflow reads the base path from the repository's Pages settings: none for a custom domain, and the repository path for a `github.io` project site. Keep `deploy.yml` as the only workflow that publishes to Pages.
 
 ## Update profile stats
 
